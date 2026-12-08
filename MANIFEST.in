@@ -1,0 +1,2 @@
+recursive-include drivers *.py
+recursive-include tests *.py *.feature
